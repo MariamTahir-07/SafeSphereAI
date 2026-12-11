@@ -2,7 +2,7 @@
 
 Your intelligent digital safety companion.
 
-[Live Demo](https://safe-sphere-3-d.vercel.app/) | [Repository](https://github.com/MariamTahir-07/SafeSphereAI)
+[Live Demo](https://safe-sphere-3-d.vercel.app/)
 
 ---
 
